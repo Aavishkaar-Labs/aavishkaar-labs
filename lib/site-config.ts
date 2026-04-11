@@ -17,9 +17,7 @@ export const siteConfig = {
     "product engineering",
   ],
   links: {
-    twitter: "https://twitter.com/aavishkaarlabs",
     github: "https://github.com/Aavishkaar-Labs",
-    linkedin: "https://linkedin.com/company/aavishkaarlabs",
   },
 } as const;
 
