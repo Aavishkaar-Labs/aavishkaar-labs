@@ -16,15 +16,11 @@ export function generateOrganizationSchema() {
     description:
       "A technology umbrella brand building the next generation of digital products and applications.",
     foundingDate: "2026",
-    sameAs: [
-      "https://twitter.com/aavishkaarlabs",
-      "https://linkedin.com/company/aavishkaarlabs",
-      "https://github.com/aavishkaarlabs",
-    ],
+    sameAs: ["https://github.com/aavishkaarlabs"],
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "customer service",
-      email: "hello@aavishkaarlabs.com",
+      email: "aavishkaarlabs@gmail.com",
     },
   };
 }
