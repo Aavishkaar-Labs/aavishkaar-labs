@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── CSS custom properties ─────────────────────────────────────
+   Theme-aware values that can't be expressed as plain Tailwind
+   classes (gradients, per-component accent color).             */
+:root {
+  /* Product card accent — readable in light mode */
+  --product-accent: #0097B2;
+}
+.dark {
+  /* Product card accent — electric cyan for dark */
+  --product-accent: #00e5ff;
+}
+
+@layer base {
+  :root {
+    --brand-900:    #0a1628;
+    --brand-800:    #0f2341;
+    --cyan-electric:#00e5ff;
+    --cyan-glow:    #00b8d4;
+    --spark:        #fbbf24;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Light-mode scrollbar */
+  ::-webkit-scrollbar          { width: 6px; }
+  ::-webkit-scrollbar-track    { background: #F7FAFF; }
+  ::-webkit-scrollbar-thumb    { background: #C0D4E8; border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: #9EE8E7; }
+
+  /* Text selection */
+  ::selection {
+    background: rgba(0, 180, 212, 0.2);
+    color: inherit;
+  }
+}
+
+/* Dark-mode scrollbar */
+.dark ::-webkit-scrollbar-track     { background: #030b1a; }
+.dark ::-webkit-scrollbar-thumb     { background: rgba(0, 229, 255, 0.2); }
+.dark ::-webkit-scrollbar-thumb:hover { background: rgba(0, 229, 255, 0.35); }
+
+@layer utilities {
+  /* ── Section gradient background (Hero + About + CTA) ─────── */
+  .bg-section-gradient {
+    background: linear-gradient(140deg, #F0F4FF 0%, #F7FAFF 50%, #EDFCFD 100%);
+  }
+
+  /* ── Gradient accent text ──────────────────────────────────── */
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    /* Light: brand blue-to-teal per spec */
+    background-image: linear-gradient(90deg, #00B4D8, #00E5D4);
+  }
+
+  .text-gradient-warm {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%);
+  }
+
+  /* ── Glows ─────────────────────────────────────────────────── */
+  .glow-cyan {
+    box-shadow: 0 0 20px rgba(0, 201, 200, 0.25),
+                0 0 60px rgba(0, 201, 200, 0.08);
+  }
+
+  /* ── Section divider ───────────────────────────────────────── */
+  /* Light: flat #C8D8EC at 0.5px; Dark: cyan gradient at 1px   */
+  .glow-line {
+    height: 0.5px;
+    background: #C8D8EC;
+  }
+
+  /* ── Noise texture overlay ─────────────────────────────────── */
+  .noise-overlay { position: relative; }
+  .noise-overlay::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: 0.02;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  /* ── Card border — light: 0.5px solid #C0D4E8 ─────────────── */
+  .border-glow {
+    border: 0.5px solid #C0D4E8;
+  }
+
+  .border-glow-hover { @apply transition-all duration-300; }
+  .border-glow-hover:hover {
+    border-color: #9EE8E7;
+    box-shadow: 0 2px 16px rgba(0, 201, 200, 0.08);
+  }
+}
+
+/* ── Dark-mode overrides for custom utilities ──────────────────
+   Placed outside @layer so they always outrank layer utilities. */
+
+.dark .text-gradient {
+  background-image: linear-gradient(135deg, #00e5ff 0%, #4ea8de 50%, #00b8d4 100%);
+}
+
+.dark .glow-cyan {
+  box-shadow: 0 0 20px rgba(0, 229, 255, 0.15),
+              0 0 60px rgba(0, 229, 255, 0.05);
+}
+
+.dark .glow-line {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(0, 229, 255, 0.3), transparent);
+}
+
+.dark .border-glow {
+  border: 1px solid rgba(0, 229, 255, 0.08);
+}
+
+.dark .border-glow-hover:hover {
+  border-color: rgba(0, 229, 255, 0.2);
+  box-shadow: 0 0 30px rgba(0, 229, 255, 0.06);
+}

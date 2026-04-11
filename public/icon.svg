@@ -1,0 +1,16 @@
+<svg width="32" height="32" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="80" height="80" rx="16" fill="#0a1628"/>
+  <path d="M40 14L54 40L40 66L26 40Z" fill="url(#fg)"/>
+  <path d="M40 14L48 2L54 14Z" fill="#4ea8de" opacity="0.75"/>
+  <path d="M54 40L68 32L66 48Z" fill="#00e5ff" opacity="0.8"/>
+  <path d="M40 66L32 78L26 66Z" fill="#4ea8de" opacity="0.5"/>
+  <path d="M26 40L12 48L14 32Z" fill="#2d7dd2" opacity="0.45"/>
+  <circle cx="60" cy="22" r="4" fill="#fbbf24"/>
+  <circle cx="60" cy="22" r="8" fill="#fbbf24" opacity="0.15"/>
+  <defs>
+    <linearGradient id="fg" x1="26" y1="14" x2="54" y2="66" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2d7dd2"/>
+      <stop offset="1" stop-color="#1a4080"/>
+    </linearGradient>
+  </defs>
+</svg>
