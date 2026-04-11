@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { LogoIcon } from "@/components/logo";
 
 export default function NotFound() {
@@ -9,12 +10,12 @@ export default function NotFound() {
         <p className="font-body text-lg text-brand-300 mb-8">
           This page doesn&apos;t exist yet. Maybe we should invent it.
         </p>
-        <a
+        <Link
           href="/"
           className="inline-flex items-center gap-2 px-6 py-3 rounded-full font-body font-medium text-sm text-brand-950 bg-cyan-electric hover:bg-cyan-soft transition-all duration-300"
         >
           Back to Home
-        </a>
+        </Link>
       </div>
     </div>
   );

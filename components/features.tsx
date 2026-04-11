@@ -1,8 +1,6 @@
 "use client";
 
-import { useMemo } from "react";
 import { SectionHeader } from "@/components/section-header";
-import { cn } from "@/lib/utils";
 
 interface Feature {
   number: string;

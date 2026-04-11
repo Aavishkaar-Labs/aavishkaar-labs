@@ -1,8 +1,6 @@
 "use client";
 
-import { useMemo } from "react";
 import { SectionHeader } from "@/components/section-header";
-import { cn } from "@/lib/utils";
 
 const stats = [
   { label: "Founded", value: "2026" },
@@ -11,7 +9,6 @@ const stats = [
 ];
 
 export function About() {
-  const yearsSinceFounded = new Date().getFullYear() - 2023;
 
   return (
     <section
