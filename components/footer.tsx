@@ -3,7 +3,7 @@ import { LogoFull } from "@/components/logo";
 import { siteConfig } from "@/lib/site-config";
 
 const footerLinks = {
-  Products: [{ label: "Artha — Coming Soon", href: "#products" }],
+  Products: [{ label: "Dekodd — Coming Soon", href: "#products" }],
   Company: [{ label: "About", href: "#about" }],
 } as const;
 

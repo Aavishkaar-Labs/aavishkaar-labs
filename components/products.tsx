@@ -22,17 +22,27 @@ const statusConfig = {
 
 const products: Product[] = [
   {
-    name: "Artha",
+    name: "Dekodd",
     tagline: "Intelligent Wealth Management",
     description:
-      "A personal finance ecosystem that understands your goals. Artha combines behavioral science with machine learning to automate wealth building.",
+      "A personal finance ecosystem that understands your goals. Dekodd combines behavioral science with machine learning to automate wealth building.",
     icon: (
-      <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-        <path strokeLinecap="round" strokeLinejoin="round" d="M12 6v12m-3-2.818.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+      <svg
+        className="w-6 h-6"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+        strokeWidth={1.5}
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          d="M12 6v12m-3-2.818.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"
+        />
       </svg>
     ),
     accentColor: "#00e5ff",
-    href: "#artha",
+    href: "#dekodd",
     status: "lab",
   },
   // Add more products here as needed
@@ -62,7 +72,7 @@ export function Products() {
               className={cn(
                 "group relative rounded-2xl bg-white dark:bg-[#0c2244] border-glow border-glow-hover p-8 lg:p-10",
                 "transition-all duration-500 w-full max-w-xl",
-                "shadow-sm dark:shadow-none"
+                "shadow-sm dark:shadow-none",
               )}
               style={{ animationDelay: `${i * 0.1}s` }}
             >
@@ -76,7 +86,12 @@ export function Products() {
                     {product.icon}
                   </div>
                   <div className="flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 dark:bg-[#081b36] border border-slate-200 dark:border-[rgba(0,229,255,0.08)]">
-                    <span className={cn("w-1.5 h-1.5 rounded-full", statusConfig[product.status].dotColor)} />
+                    <span
+                      className={cn(
+                        "w-1.5 h-1.5 rounded-full",
+                        statusConfig[product.status].dotColor,
+                      )}
+                    />
                     <span className="font-mono text-[10px] tracking-wider text-slate-500 dark:text-brand-400 uppercase">
                       {statusConfig[product.status].label}
                     </span>
