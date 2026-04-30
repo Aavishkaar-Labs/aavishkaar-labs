@@ -24,14 +24,14 @@ Aavishkaar Labs is a **technology umbrella brand** that hosts multiple digital p
 
 ## Tech Stack
 
-| Layer         | Choice                          |
-|---------------|---------------------------------|
-| Framework     | Next.js 15 (App Router)         |
-| Language      | TypeScript 5.7                  |
-| Styling       | Tailwind CSS 3.4                |
-| Fonts         | Outfit (display), Plus Jakarta Sans (body), JetBrains Mono (mono) — loaded via `next/font/google` with `display: swap` |
-| Deployment    | Vercel (primary) or Docker      |
-| Linting       | ESLint with `next/core-web-vitals` |
+| Layer      | Choice                                                                                                                 |
+| ---------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Framework  | Next.js 15 (App Router)                                                                                                |
+| Language   | TypeScript 5.7                                                                                                         |
+| Styling    | Tailwind CSS 3.4                                                                                                       |
+| Fonts      | Outfit (display), Plus Jakarta Sans (body), JetBrains Mono (mono) — loaded via `next/font/google` with `display: swap` |
+| Deployment | Vercel (primary) or Docker                                                                                             |
+| Linting    | ESLint with `next/core-web-vitals`                                                                                     |
 
 Additional dependencies: `next-themes` (v0.x) for dark/light mode switching. All other UI is CSS-only; no shadcn, Radix, or Framer Motion.
 
@@ -93,18 +93,18 @@ The SVG uses **`currentColor` throughout** for all strokes and fills (except the
 
 ### Color Palette
 
-| Token              | Hex         | Role                              |
-|--------------------|-------------|-----------------------------------|
-| `brand-900`        | `#0a1628`   | Primary dark background           |
-| `brand-800`        | `#0f2341`   | Elevated surfaces                 |
-| `cyan-electric`    | `#00e5ff`   | Primary accent, CTAs, highlights  |
-| `cyan-glow`        | `#00b8d4`   | Secondary accent                  |
-| `cyan-soft`        | `#80f0ff`   | Hover states                      |
-| `spark` / `spark-hot` | `#fbbf24` / `#f59e0b` | Spark accent, warmth    |
-| `surface-primary`  | `#030b1a`   | Page background                   |
-| `surface-elevated` | `#081b36`   | Cards, overlays                   |
-| `surface-card`     | `#0c2244`   | Product cards                     |
-| `surface-border`   | `rgba(0,229,255,0.08)` | Subtle borders           |
+| Token                 | Hex                    | Role                             |
+| --------------------- | ---------------------- | -------------------------------- |
+| `brand-900`           | `#0a1628`              | Primary dark background          |
+| `brand-800`           | `#0f2341`              | Elevated surfaces                |
+| `cyan-electric`       | `#00e5ff`              | Primary accent, CTAs, highlights |
+| `cyan-glow`           | `#00b8d4`              | Secondary accent                 |
+| `cyan-soft`           | `#80f0ff`              | Hover states                     |
+| `spark` / `spark-hot` | `#fbbf24` / `#f59e0b`  | Spark accent, warmth             |
+| `surface-primary`     | `#030b1a`              | Page background                  |
+| `surface-elevated`    | `#081b36`              | Cards, overlays                  |
+| `surface-card`        | `#0c2244`              | Product cards                    |
+| `surface-border`      | `rgba(0,229,255,0.08)` | Subtle borders                   |
 
 ### Typography
 
@@ -151,6 +151,7 @@ The SVG uses **`currentColor` throughout** for all strokes and fills (except the
 ## Pending Tasks
 
 ### High Priority
+
 - [ ] Generate raster favicon files (`favicon.ico`, `apple-touch-icon.png`, `android-chrome-192x192.png`, `android-chrome-512x512.png`) from the SVG source
 - [ ] Create OG image (`/public/og-image.png`, 1200×630px)
 - [ ] Replace placeholder URLs in `lib/site-config.ts` with production domain
@@ -159,6 +160,7 @@ The SVG uses **`currentColor` throughout** for all strokes and fills (except the
 - [ ] Add analytics (Vercel Analytics, Plausible, or PostHog)
 
 ### Medium Priority
+
 - [ ] Add scroll-triggered reveal animations (Intersection Observer) for sections
 - [ ] Add mouse-follow glow effect on product cards (track `--mouse-x`, `--mouse-y` CSS vars)
 - [ ] Build individual product pages (`/products/prism`, `/products/forge`, etc.)
@@ -169,6 +171,7 @@ The SVG uses **`currentColor` throughout** for all strokes and fills (except the
 - [ ] Self-host fonts (download Outfit, Plus Jakarta Sans, JetBrains Mono to `/public/fonts/`) for zero external requests
 
 ### Low Priority
+
 - [x] Add dark/light theme toggle — implemented via `next-themes` with system preference + manual toggle
 - [ ] Add i18n support
 - [ ] Add page transition animations
@@ -192,7 +195,7 @@ The SVG uses **`currentColor` throughout** for all strokes and fills (except the
 
 1. **Umbrella brand model**: Aavishkaar Labs is not a single product. It's a studio/holding structure. The landing page must communicate "ecosystem" — multiple products under one roof. The product card system is designed to scale; new products should be trivial to add.
 
-2. **Active products**: The ecosystem section currently lists **one product** — a finance app using the placeholder name **"Artha"** (Sanskrit for *wealth/prosperity*, fits the brand's naming philosophy). Status is `coming-soon`. All previous illustrative placeholders (Prism, Forge, Meridian, Cortex) have been removed. Update the `name`, `tagline`, and `description` fields in `components/products.tsx` (lines 15–19) once the real product name is confirmed.
+2. **Active products**: The ecosystem section currently lists **one product** — a finance app using the placeholder name **"Dekodd"** (Sanskrit for _wealth/prosperity_, fits the brand's naming philosophy). Status is `coming-soon`. All previous illustrative placeholders (Prism, Forge, Meridian, Cortex) have been removed. Update the `name`, `tagline`, and `description` fields in `components/products.tsx` (lines 15–19) once the real product name is confirmed.
 
 3. **Brand identity artifacts exist**: A separate brand identity guide was created earlier in the conversation (HTML file with logo variants, color palette, typography, app icon scaling, and design rationale). That file used slightly different color values (older palette with `#3B82F6` blues and Sora font). The **Next.js project is the canonical source** — it uses the refined palette (`#00e5ff` cyan-electric) and Outfit font. Defer to the Next.js `tailwind.config.ts` for all token values.
 
@@ -222,7 +225,7 @@ When continuing work on this project in VS Code:
 
 8. **Commit messages**: Use conventional commits (`feat:`, `fix:`, `chore:`, `docs:`, `style:`, `refactor:`).
 
-9. **Don't break the existing design language**. When in doubt about a design decision, reference the color palette and typography section above. The aesthetic is: *precise, geometric, premium, minimal, dark*.
+9. **Don't break the existing design language**. When in doubt about a design decision, reference the color palette and typography section above. The aesthetic is: _precise, geometric, premium, minimal, dark_.
 
 10. **Test responsively**. Every component must work at 320px (mobile), 768px (tablet), and 1280px+ (desktop). The existing breakpoints in Tailwind are standard (`sm`, `md`, `lg`, `xl`).
 
@@ -231,20 +234,23 @@ When continuing work on this project in VS Code:
 ## Session Changelog
 
 ### April 10, 2026 — Session 1
+
 - **Products section overhauled**: Removed all 4 illustrative placeholder products (Prism, Forge, Meridian, Cortex).
-- **Finance app added**: Single `coming-soon` product card added in `components/products.tsx`. Placeholder name "Artha" (Sanskrit: *wealth/prosperity*) — to be replaced when real name is confirmed.
+- **Finance app added**: Single `coming-soon` product card added in `components/products.tsx`. Placeholder name "Dekodd" (Sanskrit: _wealth/prosperity_) — to be replaced when real name is confirmed.
 - **Layout adjusted**: Products grid changed from `sm:grid-cols-2` to `flex justify-center` with `max-w-xl` on the card, appropriate for a single-item listing. Revert this when a second product is added (see instruction #6 above).
 - **Section description updated**: Copy changed to reflect a single upcoming launch rather than a multi-product ecosystem.
 
 ### April 10, 2026 — Session 3: Dark / Light Mode
 
 **Architecture:**
+
 - `next-themes` installed; `tailwind.config.ts` set to `darkMode: "class"`.
 - `components/theme-provider.tsx` (NEW): thin `"use client"` wrapper around `NextThemesProvider`. Configured with `attribute="class" defaultTheme="system" enableSystem disableTransitionOnChange`.
 - `components/theme-toggle.tsx` (NEW): Sun/Moon toggle button; uses `resolvedTheme` + a `mounted` guard to prevent hydration mismatch. Placed in Navbar (desktop + mobile).
 - `app/layout.tsx`: `<body>` sets base light/dark Tailwind classes (`bg-slate-50 dark:bg-[#030b1a]`); viewport `themeColor` now has separate light/dark entries.
 
 **Color strategy — light mode palette:**
+
 - Backgrounds: `bg-slate-50` (page) · `bg-white` (cards) · `bg-slate-100` (elevated / footer)
 - Text: `text-slate-900` (headings) · `text-slate-700` (body) · `text-slate-600` (secondary) · `text-slate-500` (muted) · `text-slate-400` (very muted)
 - Borders: `border-slate-200` (everywhere `border-surface-border` was used)
@@ -252,6 +258,7 @@ When continuing work on this project in VS Code:
 - Accent buttons: `bg-cyan-electric` is kept in both modes (button contrast is fine)
 
 **Custom CSS utilities updated (`globals.css`):**
+
 - `.glow-line`: light → `rgba(0,0,0,0.08)` solid; dark → cyan gradient (override via `.dark .glow-line`)
 - `.border-glow`: light → `rgba(0,0,0,0.08)`; dark → `rgba(0,229,255,0.08)` (override via `.dark .border-glow`)
 - `.border-glow-hover:hover`: light → subtle shadow; dark → cyan glow shadow
@@ -259,7 +266,8 @@ When continuing work on this project in VS Code:
 **Files updated:** tailwind.config.ts, globals.css, layout.tsx, logo.tsx, navbar.tsx, hero.tsx, section-header.tsx, about.tsx, products.tsx, features.tsx, cta.tsx, footer.tsx
 
 ### April 10, 2026 — Session 2
+
 - **Logo replaced**: Old "Prism of Invention" SVG replaced with "The Circuit Tree" (Concept 3 from `aavishkaar-labs-logo-concepts.html`). New logo: root node → vertical trunk → 3 branching levels → terminal nodes.
 - **All logo colors → `currentColor`**: The SVG no longer hardcodes any hex colors. Pass `className="text-cyan-electric"` (or any `text-*`) to control the color. The "A" glyph in the root circle is permanently `fill="white"`. ViewBox is `0 0 180 210`; width is auto-calculated from the `size` prop.
 - **`<a>` → `<Link>` across all components**: Fixed Next.js lint error `@next/next/no-html-link-for-pages`. Files changed: `logo.tsx` (home link), `navbar.tsx` (all nav + CTA links), `footer.tsx` (footer link columns), `cta.tsx` (Explore Products hash link). External links (`mailto:`, social URLs with `target="_blank"`) correctly remain as `<a>`.
-- **Footer Products updated**: Removed old placeholder product links; now shows "Artha — Coming Soon" pointing to `#products`.
+- **Footer Products updated**: Removed old placeholder product links; now shows "Dekodd — Coming Soon" pointing to `#products`.
